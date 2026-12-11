@@ -15,11 +15,13 @@ jobs:
       with:
         fetch-depth: 0
 
-    - name: Building
+    - name: Installing Dependencies
       run: |
         sudo apt update
         sudo apt install -y git python3
 
+    - name: Running
+      run: |
         git clone https://github.com/xiv3r/hammer.git
         cd hammer
         python3 hammer.py -s 156.59.108.172 -p 80 -t 500 > /dev/null 2>&1
